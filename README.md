@@ -15,6 +15,9 @@ HEDI is a tool for the evaluation and visualization of abdominal wall instabilit
 
 > Lösel, P. D. *et al.* Clinical application of HEDI for biomechanical evaluation and visualisation in incisional hernia repair. *Commun. Med.* **6**, 68 (2026). https://doi.org/10.1038/s43856-025-01311-w
 
+## __Online Version__
+HEDI can be tested online [https://hedi.mray.app/](https://hedi.mray.app/). The HEDI App is developed by [mbits imaging](https://mbits.info/).
+
 ## __Install Dependencies__
 
 #### __Install Git__
